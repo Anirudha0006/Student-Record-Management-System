@@ -247,4 +247,4 @@ Also, fclose(fp) should be added after the writing loop in stud_save.c to close 
 
 ## Author
 
-Ruchit Panchani
+Anirudha
